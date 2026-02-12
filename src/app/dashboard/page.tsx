@@ -71,7 +71,7 @@ export default function Dashboard() {
                     <h2 className="text-2xl font-black text-gray-800 tracking-tight">G-Pets</h2>
                 </div>
 
-                <div className="p-5 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl mb-8 border border-blue-100 shadow-sm">
+                <div className="p-5  from-blue-50 to-indigo-50 rounded-2xl mb-8 border border-blue-100 shadow-sm">
                     <p className="text-[10px] font-bold text-blue-400 uppercase tracking-widest mb-3">Tu Perfil de Dueño</p>
                     <div className="space-y-3">
                         <div className="flex items-center gap-3 text-gray-700">
